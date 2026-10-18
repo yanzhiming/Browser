@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+build-*/
+out/
+
+# CEF 二进制（绝不提交仓库）
+third_party/cef/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# CMake
+CMakeUserPresets.json
+compile_commands.json
+.cache/

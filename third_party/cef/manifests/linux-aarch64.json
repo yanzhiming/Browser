@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "platform": "linuxarm64",
+  "arch": "aarch64",
+  "channel": "stable",
+  "distribution": "minimal",
+  "cef_version": "latest",
+  "sha1": null,
+  "notes": "官方构建服务当前提供 linuxarm64 分发包（v2 方案 5.4 已核实）。manifest 存在不等于运行时验证完成：ARM64 仍须在目标设备完成阶段 0 最小原型验证（方案 13 阶段 0 验收标准）。"
+}

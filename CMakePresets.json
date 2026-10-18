@@ -1,0 +1,78 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build-${presetName}",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    },
+    {
+      "name": "debug",
+      "inherits": "base",
+      "displayName": "Debug (core + tests, UI auto-detect)",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "JUMBOTRON_ENABLE_TESTS": "ON"
+      }
+    },
+    {
+      "name": "release",
+      "inherits": "base",
+      "displayName": "Release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "JUMBOTRON_ENABLE_TESTS": "ON"
+      }
+    },
+    {
+      "name": "relwithdebinfo",
+      "inherits": "base",
+      "displayName": "RelWithDebInfo (性能分析与发布诊断)",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo"
+      }
+    },
+    {
+      "name": "debug-core",
+      "inherits": "base",
+      "displayName": "Debug core-only (无 GUI 依赖环境)",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "JUMBOTRON_ENABLE_UI": "OFF",
+        "JUMBOTRON_ENABLE_TESTS": "ON"
+      }
+    },
+    {
+      "name": "debug-cef",
+      "inherits": "debug",
+      "displayName": "Debug with CEF (JUMBOTRON_CEF_ROOT 指向 fetch-cef.py 产物)",
+      "cacheVariables": {
+        "JUMBOTRON_ENABLE_CEF": "ON",
+        "JUMBOTRON_CEF_ROOT": "${sourceDir}/third_party/cef/dist/cef"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "debug", "configurePreset": "debug" },
+    { "name": "release", "configurePreset": "release" },
+    { "name": "relwithdebinfo", "configurePreset": "relwithdebinfo" },
+    { "name": "debug-core", "configurePreset": "debug-core" },
+    { "name": "debug-cef", "configurePreset": "debug-cef" }
+  ],
+  "testPresets": [
+    {
+      "name": "debug",
+      "configurePreset": "debug",
+      "output": { "outputOnFailure": true }
+    },
+    {
+      "name": "debug-core",
+      "configurePreset": "debug-core",
+      "output": { "outputOnFailure": true }
+    }
+  ]
+}

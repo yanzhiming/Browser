@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "platform": "linux64",
+  "arch": "x86_64",
+  "channel": "stable",
+  "distribution": "minimal",
+  "cef_version": "latest",
+  "sha1": null,
+  "notes": "cef_version=latest 表示由 fetch-cef.py 在获取时选择上游最新 stable 并回写锁定；发布版本必须改为精确版本号与 sha1（方案 5.4 / 10.3）。官方构建服务当前提供 linux64 分发包。"
+}
