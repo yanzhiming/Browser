@@ -1,6 +1,8 @@
 # Jumbotron Browser
 
-GNOME 原生极简 Chromium 浏览器（项目代号 Jumbotron Browser，方案文档曾用代号 Aurora Browser）。
+GNOME 原生极简 Chromium 浏览器（项目代号 **Jumbotron Browser**，方案文档曾用代号 Aurora Browser / WeBrowser）。
+
+完整设计基线：[docs/project-plan-v2.md](docs/project-plan-v2.md)（项目方案 v2，含修订记录）。
 
 - **界面**：GTK4 + libadwaita（原生 GNOME 体验，不用 HTML 模拟 UI）
 - **内核**：Chromium（通过 CEF 集成，优先验证 OSR 离屏渲染路线）
@@ -8,7 +10,7 @@ GNOME 原生极简 Chromium 浏览器（项目代号 Jumbotron Browser，方案�
 - **目标架构**：x86_64、AArch64（ARM64）第一优先级；其他架构预留
 - **语言/构建**：C++20 / CMake（Ninja 或 Unix Makefiles）
 
-完整设计基线见 `docs/`（架构、构建指南、多架构规范、安全、路线图）与 `docs/adr/`（架构决策记录）。
+完整设计基线见 `docs/project-plan-v2.md`（项目方案 v2）与 `docs/adr/`（架构决策记录）；工程侧摘要见 `docs/` 其余文档。
 
 ## 当前状态：阶段 0 —— 技术可行性验证
 

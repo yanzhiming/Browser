@@ -1,6 +1,6 @@
 # 架构概览
 
-完整设计基线见《Jumbotron Browser 项目方案 v2》（仓库外文档，曾用代号 Aurora Browser）；本文是工程侧摘要。
+完整设计基线见《Jumbotron Browser 项目方案 v2》（`docs/project-plan-v2.md`）；本文是工程侧摘要。
 
 ## 分层
 
